@@ -23,7 +23,7 @@ A Django-based web application for voice cloning using the Qwen3-TTS model. Uplo
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/saadsh15/stos.git
 cd stos
 ```
 
