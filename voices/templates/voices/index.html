@@ -1,0 +1,66 @@
+{% extends 'voices/base.html' %}
+
+{% block content %}
+<div class="container">
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Clone Any Voice with AI</h1>
+        <p>Transform text into speech using cutting-edge voice cloning technology powered by Qwen TTS</p>
+        {% if not user.is_authenticated %}
+        <a href="{% url 'register' %}" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 32px;">Start
+            Cloning Voices</a>
+        {% else %}
+        <a href="{% url 'dashboard' %}" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 32px;">Go to
+            Dashboard</a>
+        {% endif %}
+    </div>
+
+    <!-- Features -->
+    <div class="card-grid">
+        <div class="card">
+            <h2>🎯 High-Quality Cloning</h2>
+            <p>Upload a short audio clip and our AI will learn to replicate the voice with stunning accuracy.</p>
+        </div>
+        <div class="card">
+            <h2>🌍 Multi-Language Support</h2>
+            <p>Support for 10+ languages including English, Chinese, Japanese, Korean, and more.</p>
+        </div>
+        <div class="card">
+            <h2>⚡ Fast Generation</h2>
+            <p>Generate speech in seconds with our optimized TTS model running on powerful GPUs.</p>
+        </div>
+        <div class="card">
+            <h2>🔒 Secure & Private</h2>
+            <p>Your voice profiles and generated audio are stored securely and privately.</p>
+        </div>
+        <div class="card">
+            <h2>🎨 Custom Voice Library</h2>
+            <p>Create and manage multiple voice profiles for different characters and use cases.</p>
+        </div>
+        <div class="card">
+            <h2>📱 Easy to Use</h2>
+            <p>Simple, intuitive interface designed with Apple's design principles in mind.</p>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <div style="margin-top: 3rem;">
+        <h2 style="text-align: center; margin-bottom: 2rem; font-size: 2.5rem;">How It Works</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>1️⃣ Upload Reference Audio</h3>
+                <p>Provide a 3-10 second audio clip of the voice you want to clone along with its transcript.</p>
+            </div>
+            <div class="card">
+                <h3>2️⃣ Create Voice Profile</h3>
+                <p>Our AI analyzes the audio and creates a unique voice profile that captures the speaker's
+                    characteristics.</p>
+            </div>
+            <div class="card">
+                <h3>3️⃣ Generate Speech</h3>
+                <p>Type any text and our model will synthesize it in the cloned voice. Download and use anywhere!</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

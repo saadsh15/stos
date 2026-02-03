@@ -1,0 +1,37 @@
+{% extends 'voices/base.html' %}
+
+{% block title %}Login - VoiceClone{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div style="max-width: 500px; margin: 3rem auto;">
+        <div class="card">
+            <h1 style="margin-bottom: 1.5rem; text-align: center;">Welcome Back</h1>
+            <form method="post">
+                {% csrf_token %}
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="username"
+                        style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Username</label>
+                    <input type="text" name="username" id="username" class="form-input"
+                        placeholder="Enter your username" required>
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="password"
+                        style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Password</label>
+                    <input type="password" name="password" id="password" class="form-input"
+                        placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;">Login</button>
+
+                <p style="text-align: center; color: var(--text-secondary);">
+                    Don't have an account? <a href="{% url 'register' %}" style="color: var(--primary);">Register
+                        here</a>
+                </p>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
